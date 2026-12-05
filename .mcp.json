@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "trulata": {
+      "url": "https://api.trulata.com/mcp"
+    }
+  }
+}
